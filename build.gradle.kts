@@ -13,7 +13,7 @@ buildscript {
             // Avoid https://github.com/advisories/GHSA-wg6q-6289-32hp
             classpath("org.bouncycastle:bcpkix-jdk18on:1.86")
             classpath("org.bouncycastle:bcprov-jdk18on:1.87")
-            classpath("org.bouncycastle:bcutil-jdk18on:1.86")
+            classpath("org.bouncycastle:bcutil-jdk18on:1.87")
         }
     }
 }
