@@ -1406,9 +1406,9 @@ checksum = "49f1f14873335454500d59611f1cf4a4b0f786f9ac11f4312a78e4cf2566695b"
 
 [[package]]
 name = "janus_core"
-version = "0.7.148"
+version = "0.7.149"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7b31675696ae89464d299121a646b310821a58bc06f63118330dbccb57b25107"
+checksum = "a9526ba301944f9cfe97f930a77aebc2f00876b09c48c1611d22a72888ef18a9"
 dependencies = [
  "anyhow",
  "aws-lc-rs",
@@ -1439,9 +1439,9 @@ dependencies = [
 
 [[package]]
 name = "janus_messages"
-version = "0.7.148"
+version = "0.7.150"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f99c31008b10870537bc20f272d89af712633dc6004d30b87d05234f6e79f2b3"
+checksum = "87123c214daccce1be85d8f94cbc785ecac769b1ceb3eea58e6f6d374d9c1c38"
 dependencies = [
  "anyhow",
  "base64",
