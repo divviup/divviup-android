@@ -7,7 +7,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/dependency-review-action@v5.0.1'
         - 'actions/setup-java@v6.3.0'
-        - 'cargo-bins/cargo-binstall@v1.29.0'
+        - 'cargo-bins/cargo-binstall@v1.30.0'
         - 'dtolnay/rust-toolchain@master'
         - 'gradle/actions@v6.4.1'
         - 'swatinem/rust-cache@v2.9.3'
@@ -15,7 +15,7 @@ workflows:
     '.github/workflows/publish.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.3.0'
-        - 'cargo-bins/cargo-binstall@v1.29.0'
+        - 'cargo-bins/cargo-binstall@v1.30.0'
         - 'dtolnay/rust-toolchain@master'
         - 'gradle/actions@v6.4.1'
 dependencies:
@@ -34,9 +34,9 @@ dependencies:
         commit: 'sha1-d1374f8ac74474200d16ef8ecee22c7ae7a51880'
         owner_id: 44036562
         repo_id: 196057608
-    'cargo-bins/cargo-binstall@v1.29.0':
-        ref: 'v1.29.0'
-        commit: 'sha1-4d49f1d1ac88532b821c23d8f99c7ead3753d536'
+    'cargo-bins/cargo-binstall@v1.30.0':
+        ref: 'v1.30.0'
+        commit: 'sha1-61bf47cba4e290bf1ba43faad383b29f44f7e5c6'
         owner_id: 110581826
         repo_id: 321270638
     'dtolnay/rust-toolchain@master':
